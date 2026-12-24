@@ -1,0 +1,83 @@
+/* 触控端优化：增大点击区域，防止 iOS 输入框自动缩放 */
+@media (pointer: coarse), (max-width: 768px) {
+  /* 分页 */
+  #pagination .pagination > *:not(.space),
+  .pagination .page-number,
+  .pagination .extend {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin: 2px;
+  }
+
+  /* 导航菜单与侧边栏 */
+  #nav .menus_items .menus_item > a,
+  #sidebar-menus .menus_items .menus_item > a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  /* 标签 / 分类小药丸 */
+  .card-tag-cloud a,
+  .tag-cloud-list a,
+  .card-categories .card-category-list-link,
+  .article-meta__tags,
+  .post-meta__tags {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 6px 12px;
+    margin: 3px 2px;
+  }
+
+  /* 社交图标、页脚链接 */
+  .social-icon,
+  #footer-wrap a,
+  .footer-bar-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* 文章卡片里的元信息链接 */
+  .recent-post-info .article-meta-wrap a,
+  .post-meta a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 4px 2px;
+  }
+
+  /* 按钮类 */
+  button,
+  .anzhiyu-btn,
+  #rightside > div > button,
+  #rightside > div > a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* 输入框：16px 防止 iOS 聚焦时自动放大页面 */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+
+  /* 去掉点击高亮闪烁，保留按压反馈 */
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+  a:active,
+  button:active {
+    opacity: 0.7;
+  }
+}
