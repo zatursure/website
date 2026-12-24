@@ -1227,7 +1227,8 @@ dynamicEffect:
 # 插入代码到头部 </head> 之前 和 底部 </body> 之前
 inject:
   head:
-    # css only
+    - <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    - <link rel="manifest" href="/manifest.json">
 
   bottom:
     # 自定义js
