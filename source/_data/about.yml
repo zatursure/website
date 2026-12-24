@@ -5,13 +5,13 @@
   helloAbout: Hello
   avatarSkills:
     left:
-      - Hexo
-      - Anzhiyu
-      - Frontend
+      - Go
+      - Vue 3
+      - TypeScript
     right:
-      - Tools
-      - Notes
-      - Blog
+      - Rust
+      - C++
+      - Cloudflare
   aboutsiteTips:
     tips: 关于本站
     title1: Zatursureの小窝
@@ -29,11 +29,11 @@
     tips: 当前状态
     title: 正在做的事
     list:
-      - desc: 搭建并维护个人博客
+      - desc: 开发 NekoLink 与 NaiveN（ZakoDevTeam）
         color: "#E85D8C"
-      - desc: 整理工程化和工具配置
+      - desc: 协作 NexyrcPanel、OpenFrp Docs 与 OpenList
         color: "#43a6c6"
-      - desc: 把排错过程写成可复用记录
+      - desc: 给开源项目提 PR，把排错过程写成记录
         color: "#f2b94b"
   map:
     background: https://t.alcy.cc/ycy
