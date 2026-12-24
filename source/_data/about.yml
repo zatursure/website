@@ -31,7 +31,7 @@
     list:
       - desc: 开发 NekoLink 与 NaiveN（ZakoDevTeam）
         color: "#E85D8C"
-      - desc: 协作 OpenFrp Docs 与 OpenList
+      - desc: 折腾自建服务与家庭网络
         color: "#43a6c6"
       - desc: 给开源项目提 PR，把排错过程写成记录
         color: "#f2b94b"
